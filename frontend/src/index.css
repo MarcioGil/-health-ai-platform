@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Estilos globais personalizados */
+body {
+  @apply bg-background text-text-dark font-sans;
+}
+
+.btn-primary {
+  @apply bg-primary hover:bg-emerald-600 text-white font-bold py-2 px-4 rounded-lg transition duration-300 ease-in-out shadow-md;
+}
+
+.card {
+  @apply bg-white p-6 rounded-xl shadow-lg transition duration-300 ease-in-out hover:shadow-xl;
+}
