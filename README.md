@@ -126,6 +126,56 @@ O arquivo `backend/src/routes/diagnosisRoutes.js` contém a lógica de simulaç�
 
 ---
 
-**Autor:** Manus AI
-**Licença:** MIT (Sugestão)
-**Data:** Outubro de 2025
+---
+
+## 🧩 HealthAI: Inteligência Artificial a Serviço da Saúde e da Inovação
+
+### 💡 Introdução
+A tecnologia tem o poder de transformar vidas — e na área da saúde, essa transformação pode literalmente salvar pessoas. O projeto **HealthAI** nasceu dessa visão: unir **Inteligência Artificial, desenvolvimento web moderno e empatia humana** para criar uma plataforma que ajude usuários a compreenderem melhor seus sintomas e a encontrarem o suporte médico adequado.
+
+Como **Embaixador DIO Campus Expert**, percebi o quanto é importante que os novos desenvolvedores compreendam o impacto real que a tecnologia pode ter na sociedade. Por isso, o **HealthAI** não é apenas um exercício técnico — é um protótipo com propósito, que demonstra como o conhecimento adquirido pode ser aplicado em soluções que importam.
+
+---
+
+### ⚙️ Desenvolvimento Técnico
+O **HealthAI** foi desenvolvido com uma arquitetura **Full-Stack moderna**, composta por:
+
+- **Frontend:** Construído com **React** e **Vite**, utilizando **Tailwind CSS** para uma interface responsiva, fluida e agradável ao usuário.
+- **Backend:** Implementado com **Node.js** e **Express**, simulando APIs RESTful que tratam diagnósticos, autenticação e geolocalização.
+- **Comunicação:** Utilização do **Axios** para integração entre o frontend e o backend.
+- **IA/ML (Simulado):** Estrutura pronta para integração com **TensorFlow.js** ou **APIs médicas** externas como a *Infermedica API*.
+- **Arquitetura:** Separação clara entre frontend e backend, seguindo o conceito de **microsserviços** e boas práticas de escalabilidade.
+
+Durante o desenvolvimento, busquei manter o projeto **fiel às etapas reais de um produto de tecnologia** — desde a simulação de dados e autenticação com JWT até a estrutura para integração futura com banco de dados e APIs de inteligência artificial.  
+O código foi cuidadosamente organizado para servir como **base de estudos** e também como **modelo de arquitetura limpa** para aplicações web modernas.
+
+---
+
+### 🩺 Importância do Projeto
+Em um mundo onde o acesso à informação médica é cada vez mais buscado online, ferramentas como o **HealthAI** representam um passo importante para **educar, orientar e empoderar pessoas**.  
+Ainda que o sistema não substitua um médico, ele pode **ajudar o usuário a compreender seus sintomas, buscar ajuda profissional mais rapidamente e localizar clínicas próximas com facilidade**.
+
+Projetos assim ampliam o alcance da tecnologia de forma inclusiva e humanizada — conectando inovação à saúde, e desenvolvedores a causas reais.  
+No contexto da DIO, é um excelente exemplo de como aplicar **conceitos de Full-Stack Development, APIs e IA** em algo com propósito social.
+
+---
+
+### 💭 Reflexão Final
+O **HealthAI** é mais do que código: é um lembrete de que **cada linha que escrevemos pode impactar vidas**.  
+Quando usamos a tecnologia para cuidar, orientar e aproximar pessoas, deixamos de ser apenas desenvolvedores — nos tornamos **agentes de transformação**.
+
+E é exatamente isso que o ecossistema da DIO nos inspira a ser: profissionais que constroem tecnologia com propósito.
+
+> “A verdadeira inovação acontece quando o conhecimento técnico encontra o coração humano.” 💙  
+
+---
+
+### 👨‍💻 Sobre o Autor
+**Márcio Gil**  
+💼 *Embaixador DIO Campus Expert*  
+🔗 [LinkedIn](https://linkedin.com/in/márcio-gil-1b7669309)  
+🌐 [Deploy (GitHub Pages)](https://marciogil.github.io/-health-ai-platform/)  
+📦 [Repositório no GitHub](https://github.com/MarcioGil/-health-ai-platform.git)  
+
+Licença: **MIT**  
+Outubro de 2025
